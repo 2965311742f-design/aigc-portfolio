@@ -6,6 +6,7 @@
 
 - 网站：https://2965311742f-design.github.io/aigc-portfolio/
 - 源码仓库：https://github.com/2965311742f-design/aigc-portfolio
+- 部署记录：https://github.com/2965311742f-design/aigc-portfolio/actions
 - 发布分支：`main`，发布目录：仓库根目录。
 - 网站内容由 `content.js` 配置；图片存放在 `assets/images/`，视频存放在 `assets/videos/`。
 - `style.css` 控制外观和手机布局，`script.js` 控制详情页、视频和复制功能。
@@ -18,6 +19,8 @@
 4. 查看 Git 差异，只提交本次要发布的文件，然后推送到 `origin/main`。
 5. 在仓库 Actions 中核对 `pages build and deployment` 是否成功，并确认运行对应本次提交。
 6. 访问上面的网站链接，确认实际显示的是新版本；部署成功后仍需核对页面与素材。
+
+也可使用 GitHub Desktop 打开本仓库所在文件夹，在 Changes 中检查并提交修改，再点击 Push origin。应用中使用当前维护账号 `2965311742f-design`，并核对远程地址为上面的新仓库。
 
 代码上传和网站部署是两个步骤。仅在需要将修改上线时推送发布分支；公开仓库中的文档和文件不应包含登录令牌或本机凭据。
 
